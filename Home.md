@@ -24,17 +24,17 @@ FSK 18. Es fließt Blut. Nur wenig, aber dafür in geraumen Mengen.
 
 ## Mechaniken:
 ### Straße:
-### Wasser: 
+
+### Schienen: 
 
 
 ### Autos
 - Fahren von rechts nach links oder umgekehrt in einer Spur durchs Bild
 - Bei Kollision mit dem Hauptcharakter verliert dieser (das/ein) Leben
-### Baumstämme
+### Züge
 - Laufen von rechts nach links oder umgekehrt auf einer Spur durchs Bild
-- Die Baumstämme sind in diesem Bereich die einzige Möglichkeit für den Hauptcharakter das Wasser zu überqueren
+- Die Züge sind in diesem Bereich die einzige Möglichkeit für den Hauptcharakter die Schienen zu überqueren
 
-### Schildkröten ?
 
 
 # Mögliche Erweiterungen (vorab nicht geplant)
